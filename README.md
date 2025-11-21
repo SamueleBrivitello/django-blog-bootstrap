@@ -39,6 +39,7 @@ Per avviare il progetto in locale, segui i seguenti passaggi:
     ```bash
     pip install -r requirements.txt
     ```
+
 3.  **Esegui le migrazioni del database:**
     ```bash
     python manage.py migrate
